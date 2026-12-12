@@ -190,7 +190,7 @@ export interface AccountResult {
 export interface CreateTopupParams {
   /**
    * Credit package in rupiah. The server accepts exactly: 10000, 100000,
-   * 500000, 1000000, 2000000.
+   * 500000, 1000000, 2000000, 5000000.
    */
   amount: number;
   /** Selects the payment method for the invoice. */

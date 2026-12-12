@@ -161,7 +161,7 @@ const acc = await client.account();
 console.log('balance:', acc.saldo);
 
 const topup = await client.createTopup({
-  amount: 100_000, // 10000 | 100000 | 500000 | 1000000 | 2000000
+  amount: 100_000, // 10000 | 100000 | 500000 | 1000000 | 2000000 | 5000000
   payment_method_id: 3,
 });
 console.log('pay at:', topup.payment_url);
